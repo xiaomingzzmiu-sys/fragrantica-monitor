@@ -1440,5 +1440,16 @@ https://www.fragrantica.com/perfume/Creed/Aventus-9828.html
 https://www.fragrantica.com/perfume/Parfums-de-Marly/Althair-84109.html</textarea>
       </section>
     </main>
+    <script>
+      function checkAge() {
+        if (Date.now() - Date.parse("2026-11-06T00:10:13+08:00") > 1200000) {
+          const badge = document.querySelector(".badge");
+          badge.textContent = "超过 20 分钟未更新，以下为历史数据";
+          badge.style.cssText = "background:#fff1d6;color:#842b07;white-space:normal";
+        }
+      }
+      checkAge();
+      setInterval(checkAge, 60000);
+    </script>
   </body>
 </html>
